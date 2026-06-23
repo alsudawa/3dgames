@@ -1,0 +1,26 @@
+{
+  "name": "threejs-game-environment",
+  "version": "0.1.0",
+  "description": "A reusable Three.js environment for building 2.5D and 3D games with procedural (self-made) assets and optional external free-asset loading.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "threejs",
+    "game",
+    "2.5d",
+    "3d",
+    "webgl",
+    "procedural"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  }
+}
